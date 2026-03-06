@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: #050510;
+    color: #fff;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  /* Neon text glows */
+  .text-glow-cyan {
+    text-shadow:
+      0 0 10px #00F5FF,
+      0 0 30px #00F5FF88,
+      0 0 60px #00F5FF44;
+  }
+  .text-glow-purple {
+    text-shadow:
+      0 0 10px #BF00FF,
+      0 0 30px #BF00FF88,
+      0 0 60px #BF00FF44;
+  }
+
+  /* Border neon glow */
+  .border-glow-cyan {
+    box-shadow:
+      0 0 0 1px #00F5FF44,
+      0 0 20px #00F5FF33,
+      inset 0 0 20px #00F5FF11;
+  }
+  .border-glow-purple {
+    box-shadow:
+      0 0 0 1px #BF00FF44,
+      0 0 20px #BF00FF33,
+      inset 0 0 20px #BF00FF11;
+  }
+
+  /* Glassmorphism card */
+  .glass-card {
+    background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 100%);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+
+  /* Shimmer gradient text */
+  .text-shimmer {
+    background: linear-gradient(
+      90deg,
+      #00F5FF 0%,
+      #BF00FF 25%,
+      #00F5FF 50%,
+      #BF00FF 75%,
+      #00F5FF 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shimmer 3s linear infinite;
+  }
+
+  /* Grid dot background */
+  .bg-grid {
+    background-image:
+      radial-gradient(circle, rgba(0,245,255,0.08) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar        { width: 6px; }
+  ::-webkit-scrollbar-track  { background: #0A0A1F; }
+  ::-webkit-scrollbar-thumb  { background: #BF00FF55; border-radius: 3px; }
+}

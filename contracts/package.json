@@ -1,0 +1,20 @@
+{
+  "name": "bitvault-contracts",
+  "version": "1.0.0",
+  "description": "BitVault + PricePredictor OP_NET smart contracts (AssemblyScript)",
+  "private": true,
+  "scripts": {
+    "build": "asc assembly/BitVault.ts --config asconfig.json && node patch-wasm.mjs",
+    "build:debug": "asc assembly/BitVault.ts --config asconfig.json --target debug",
+    "build:predictor": "asc assembly/PricePredictor.ts --config asconfig.json --target predictor && node patch-predictor.mjs",
+    "build:predictor-debug": "asc assembly/PricePredictor.ts --config asconfig.json --target predictor-debug",
+    "deploy:testnet": "echo \"Deploy via OP_Wallet UI — open the extension, choose Deploy Contract, upload build/BitVault.wasm\"",
+    "deploy:predictor": "echo \"Deploy via OP_Wallet UI — open the extension, choose Deploy Contract, upload build/PricePredictor.wasm\""
+  },
+  "devDependencies": {
+    "assemblyscript": "^0.27.0"
+  },
+  "dependencies": {
+    "@btc-vision/btc-runtime": "latest"
+  }
+}

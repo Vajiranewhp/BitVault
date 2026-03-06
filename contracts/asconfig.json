@@ -1,0 +1,38 @@
+{
+  "targets": {
+    "release": {
+      "outFile": "build/BitVault.wasm",
+      "textFile": "build/BitVault.wat",
+      "sourceMap": false,
+      "optimizeLevel": 3,
+      "shrinkLevel": 1
+    },
+    "debug": {
+      "outFile": "build/BitVault.debug.wasm",
+      "textFile": "build/BitVault.debug.wat",
+      "sourceMap": true,
+      "optimizeLevel": 0,
+      "debug": true
+    },
+    "predictor": {
+      "outFile": "build/PricePredictor.wasm",
+      "textFile": "build/PricePredictor.wat",
+      "sourceMap": false,
+      "optimizeLevel": 3,
+      "shrinkLevel": 1
+    },
+    "predictor-debug": {
+      "outFile": "build/PricePredictor.debug.wasm",
+      "textFile": "build/PricePredictor.debug.wat",
+      "sourceMap": true,
+      "optimizeLevel": 0,
+      "debug": true
+    }
+  },
+  "options": {
+    "bindings": "raw",
+    "runtime": "stub",
+    "exportRuntime": false,
+    "uncheckedBehavior": "never"
+  }
+}

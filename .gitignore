@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+contracts/node_modules/
+
+# Production build
+dist/
+
+# Compiled contract binaries (deploy from local build only)
+contracts/build/
+
+# Environment — copy .env.example and fill in your deployed addresses
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
